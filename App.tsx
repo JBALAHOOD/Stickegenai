@@ -176,7 +176,7 @@ const App: React.FC = () => {
 
     useEffect(() => {
         try {
-            const storedStickers = localStorage.getItem('stickerCraftGallery');
+            const storedStickers = localStorage.getItem('stickercraft-xyz-gallery');
             if (storedStickers) {
                 setSavedStickers(JSON.parse(storedStickers));
             }
@@ -187,7 +187,7 @@ const App: React.FC = () => {
 
     useEffect(() => {
         try {
-            localStorage.setItem('stickerCraftGallery', JSON.stringify(savedStickers));
+            localStorage.setItem('stickercraft-xyz-gallery', JSON.stringify(savedStickers));
         } catch(e) {
             console.error("Failed to save stickers to localStorage", e);
         }

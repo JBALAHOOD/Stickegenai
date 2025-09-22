@@ -1,5 +1,6 @@
 {
-  "name": "stickercraft-|-cultural-digital-stickers",
+  "name": "stickercraft-xyz",
+  "description": "AI-powered cultural sticker generator with community marketplace - stickercraft.xyz",
   "private": true,
   "version": "0.0.0",
   "type": "module",

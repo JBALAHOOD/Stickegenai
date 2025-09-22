@@ -20,7 +20,7 @@ const Header: React.FC<HeaderProps> = ({ setView }) => {
             </svg>
           </div>
           <div>
-            <h1 className="text-xl font-bold text-[#2D2A3D]">StickerCraft</h1>
+            <h1 className="text-xl font-bold text-[#2D2A3D]">stickercraft.xyz</h1>
             <p className="text-sm text-gray-500">Cultural Digital Stickers</p>
           </div>
         </div>

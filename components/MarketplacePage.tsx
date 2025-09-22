@@ -107,7 +107,7 @@ const MarketplacePage: React.FC<MarketplacePageProps> = ({ setView, savedSticker
       });
     } else {
       // Fallback for browsers that don't support Web Share API
-      const shareText = `Check out this amazing AI-generated ${sticker.prompt.background} sticker! Created with StickerCraft AI.`;
+      const shareText = `Check out this amazing AI-generated ${sticker.prompt.background} sticker! Created with stickercraft.xyz AI.`;
       navigator.clipboard.writeText(shareText);
       alert('Share text copied to clipboard!');
     }

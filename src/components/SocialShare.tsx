@@ -34,7 +34,7 @@ const SocialShare: React.FC<SocialShareProps> = ({ sticker, onClose }) => {
       name: 'Twitter',
       icon: '🐦',
       color: 'bg-sky-500 hover:bg-sky-600',
-      url: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}&hashtags=AIStickers,StickerCraft,DigitalArt`
+      url: `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(shareUrl)}&hashtags=AIStickers,stickercraft,DigitalArt`
     },
     {
       name: 'Facebook',
@@ -215,7 +215,7 @@ const SocialShare: React.FC<SocialShareProps> = ({ sticker, onClose }) => {
             <h5 className="text-sm font-medium text-blue-800 mb-1">💡 Sharing Tips</h5>
             <ul className="text-xs text-blue-700 space-y-1">
               <li>• Share to WhatsApp/Telegram for instant messaging</li>
-              <li>• Use hashtags #AIStickers #StickerCraft on social media</li>
+              <li>• Use hashtags #AIStickers #stickercraft on social media</li>
               <li>• Download and add to your sticker collection</li>
             </ul>
           </div>

@@ -1,8 +1,8 @@
-# 🎨 StickerCraft - AI Cultural Sticker Generator
+# 🎨 stickercraft.xyz - AI Cultural Sticker Generator
 
 <div align="center">
 
-![StickerCraft Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
+![stickercraft.xyz Banner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
 
 **Create stunning cultural digital stickers with AI-powered generation**
 
@@ -12,7 +12,7 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.0+-38B2AC.svg)](https://tailwindcss.com/)
 [![Google Gemini](https://img.shields.io/badge/Google_Gemini-AI-orange.svg)](https://ai.google.dev/)
 
-[🚀 Live Demo](https://stickercraft.app) • [📖 Documentation](#documentation) • [🤝 Contributing](#contributing)
+[🚀 Live Demo](https://stickercraft.xyz) • [📖 Documentation](#documentation) • [🤝 Contributing](#contributing)
 
 </div>
 
@@ -171,8 +171,8 @@ const shareSticker = (sticker) => {
 VITE_GEMINI_API_KEY=your_gemini_api_key
 
 # Optional
-VITE_APP_NAME=StickerCraft
-VITE_APP_URL=https://stickercraft.app
+VITE_APP_NAME=stickercraft.xyz
+VITE_APP_URL=https://stickercraft.xyz
 ```
 
 ### **Customization**
@@ -182,7 +182,7 @@ VITE_APP_URL=https://stickercraft.app
 
 ## 📱 Mobile Support
 
-StickerCraft is fully responsive and optimized for mobile devices:
+stickercraft.xyz is fully responsive and optimized for mobile devices:
 - **Touch-friendly interface**
 - **Native sharing capabilities**
 - **Optimized image loading**
@@ -247,7 +247,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/stickercraft-cultural-digital-stickers/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/yourusername/stickercraft-cultural-digital-stickers/discussions)
-- **Email**: support@stickercraft.app
+- **Email**: support@stickercraft.xyz
 
 ---
 
